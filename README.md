@@ -1,5 +1,5 @@
 <div align ="center">
-<img width="430" height="320" alt="1000007656" src="https://github.com/user-attachments/assets/7895d463-1d0a-4426-918e-b1afcc036b7c" />
+<img width="400" height="315" alt="1000007656" src="https://github.com/user-attachments/assets/7895d463-1d0a-4426-918e-b1afcc036b7c" />
 
 
 
