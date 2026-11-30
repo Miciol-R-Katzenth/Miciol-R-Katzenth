@@ -45,7 +45,10 @@ THE KATZENTH WANTS TO SAY THANKS [KALEIDO](https://github.com/kaleidoskulls) FOR
 <summary> 🐘 yo adress me </summary>
 
  <img width="150" height="150" alt="1000005945" src="https://github.com/user-attachments/assets/d887f6d9-3ec4-44aa-8592-b05e9153c994" >
-<img width="150" height="150" alt="1000007644" src="https://github.com/user-attachments/assets/5ab033e7-a9af-429f-80bc-e1359f0bf6ac" /> <img width="150" height="150" alt="1000007995" src="https://github.com/user-attachments/assets/7f177eb2-0b9e-419f-bd1f-6885708ced20" /><img width="150" height="137" alt="1000007993" src="https://github.com/user-attachments/assets/cf45af79-6776-4989-a028-95d6875b26d1" />
+<img width="150" height="150" alt="1000007644" src="https://github.com/user-attachments/assets/5ab033e7-a9af-429f-80bc-e1359f0bf6ac" /> <img width="150" height="150" alt="1000007995" src="https://github.com/user-attachments/assets/7f177eb2-0b9e-419f-bd1f-6885708ced20" /><img width="150" height="137" alt="1000007993" src="https://github.com/user-attachments/assets/cf45af79-6776-4989-a028-95d6875b26d1" /><img width="200" height="150" alt="1000008065" src="https://github.com/user-attachments/assets/6dc66925-e5ef-45f0-8908-8555f1fe312c" />
+
+
+
 
 
 
